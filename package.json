@@ -6,7 +6,10 @@
   "type": "module",
   "scripts": {
     "images": "node scripts/fetch-images.mjs",
-    "qr": "node scripts/make-qr.mjs"
+    "optimize": "node scripts/optimize-images.mjs",
+    "qr": "node scripts/make-qr.mjs",
+    "serve": "node scripts/serve.mjs",
+    "pdf": "node scripts/make-pdf.mjs"
   },
   "devDependencies": {
     "puppeteer-core": "^25.1.0",

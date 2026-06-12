@@ -1,6 +1,6 @@
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path';
 const root=process.cwd(); const port=8123;
-const types={'.html':'text/html','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.jpg':'image/jpeg','.png':'image/png','.json':'application/json','.txt':'text/plain'};
+const types={'.html':'text/html','.css':'text/css','.js':'text/javascript','.svg':'image/svg+xml','.jpg':'image/jpeg','.webp':'image/webp','.png':'image/png','.json':'application/json','.txt':'text/plain'};
 http.createServer((req,res)=>{
   let p=decodeURIComponent(req.url.split('?')[0]); if(p==='/')p='/index.html';
   const fp=path.join(root,p);

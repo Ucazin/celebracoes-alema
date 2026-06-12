@@ -11,6 +11,7 @@
 
   DATA.forEach(function (c, i) {
     var n = String(i + 1).padStart(2, '0');
+    var webp = c.img.replace(/\.jpg$/, '.webp');
     var facts = c.fatos.map(function (f) {
       return '<div class="fact"><b>' + esc(f[0]) + '</b><span>' + esc(f[1]) + '</span></div>';
     }).join('');
@@ -25,7 +26,10 @@
       '<div class="wrap cele__grid">' +
         '<div class="cele__media">' +
           '<div class="cele__photo">' +
-            '<img class="reveal-img" src="' + c.img + '" alt="' + esc(c.nome) + ' — ' + esc(c.traducao) + '" loading="lazy">' +
+            '<picture>' +
+              '<source srcset="' + webp + '" type="image/webp">' +
+              '<img class="reveal-img" src="' + c.img + '" alt="' + esc(c.nome) + ' — ' + esc(c.traducao) + '" loading="lazy" decoding="async">' +
+            '</picture>' +
             '<div class="bar" style="background:' + c.cor + '"></div>' +
           '</div>' +
           '<div class="cele__badge"><img src="assets/svg/' + c.id + '.svg" alt="" aria-hidden="true"></div>' +
