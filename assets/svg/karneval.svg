@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Máscara de carnaval">
+  <!-- mask body -->
+  <path d="M22 50c0-9 9-14 18-12 7 1.5 13 5 20 5s13-3.5 20-5c9-2 18 3 18 12 0 16-10 30-25 33-3 .6-6 .6-9 0-3 .6-6 .6-9 0C32 80 22 66 22 50Z" fill="currentColor" fill-opacity="0.12"/>
+  <path d="M22 50c0-9 9-14 18-12 7 1.5 13 5 20 5s13-3.5 20-5c9-2 18 3 18 12 0 16-10 30-25 33-3 .6-6 .6-9 0-3 .6-6 .6-9 0C32 80 22 66 22 50Z"/>
+  <!-- eye holes -->
+  <path d="M34 52c4-5 12-5 16 0-4 5-12 5-16 0Z" fill="currentColor" stroke="none"/>
+  <path d="M70 52c4-5 12-5 16 0-4 5-12 5-16 0Z" fill="currentColor" stroke="none"/>
+  <!-- decorative top -->
+  <path d="M48 30c2-7 8-12 12-12s10 5 12 12" stroke-opacity="0.7"/>
+  <circle cx="48" cy="29" r="2.6" fill="currentColor" stroke="none"/>
+  <circle cx="72" cy="29" r="2.6" fill="currentColor" stroke="none"/>
+  <circle cx="60" cy="20" r="3" fill="currentColor" stroke="none"/>
+  <!-- handle stick -->
+  <path d="M78 86l14 18"/>
+</svg>

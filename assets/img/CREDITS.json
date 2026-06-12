@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "oktoberfest",
+    "file": "oktoberfest.jpg",
+    "title": "File:Oktoberfest 2010 - abendliche Stimmung, aufegnommen vom Bavaria-Hügel.jpg",
+    "thumburl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Oktoberfest_2010_-_abendliche_Stimmung%2C_aufegnommen_vom_Bavaria-H%C3%BCgel.jpg/1920px-Oktoberfest_2010_-_abendliche_Stimmung%2C_aufegnommen_vom_Bavaria-H%C3%BCgel.jpg",
+    "mime": "image/jpeg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Jan Czeczotka",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Oktoberfest_2010_-_abendliche_Stimmung,_aufegnommen_vom_Bavaria-H%C3%BCgel.jpg"
+  },
+  {
+    "slug": "weihnachten",
+    "file": "weihnachten.jpg",
+    "title": "File:Christkindlesm2.JPG",
+    "thumburl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Christkindlesm2.JPG/1920px-Christkindlesm2.JPG",
+    "mime": "image/jpeg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Stoschmidt",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Christkindlesm2.JPG"
+  },
+  {
+    "slug": "karneval",
+    "file": "karneval.jpg",
+    "title": "File:Aachen Rosenmontag 2009.jpg",
+    "thumburl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Aachen_Rosenmontag_2009.jpg/1920px-Aachen_Rosenmontag_2009.jpg",
+    "mime": "image/jpeg",
+    "license": "Public domain",
+    "artist": "Aymx",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Aachen_Rosenmontag_2009.jpg"
+  },
+  {
+    "slug": "ostern",
+    "file": "ostern.jpg",
+    "title": "File:Bieberbach Osterbrunnen.JPG",
+    "thumburl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Bieberbach_Osterbrunnen.JPG/1920px-Bieberbach_Osterbrunnen.JPG",
+    "mime": "image/jpeg",
+    "width": 3888,
+    "height": 2592,
+    "license": "CC BY-SA 4.0",
+    "artist": "Edbruynzeels",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Bieberbach_Osterbrunnen.JPG"
+  },
+  {
+    "slug": "einheit",
+    "file": "einheit.jpg",
+    "title": "File:Brandenburger tor evening.jpg",
+    "thumburl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Brandenburger_tor_evening.jpg/1920px-Brandenburger_tor_evening.jpg",
+    "mime": "image/jpeg",
+    "width": 2959,
+    "height": 1440,
+    "license": "CC BY-SA 3.0",
+    "artist": "Pro2",
+    "descurl": "https://commons.wikimedia.org/wiki/File:Brandenburger_tor_evening.jpg"
+  }
+]

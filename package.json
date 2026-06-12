@@ -1,0 +1,15 @@
+{
+  "name": "celebracoes-alema",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Infográfico impresso (A4) + site com motion sobre celebrações da cultura alemã.",
+  "type": "module",
+  "scripts": {
+    "images": "node scripts/fetch-images.mjs",
+    "qr": "node scripts/make-qr.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^25.1.0",
+    "qrcode": "^1.5.4"
+  }
+}

@@ -1,0 +1,120 @@
+/* ============================================================
+   Infográfico — Celebrações da Cultura Alemã
+   Tokens + componentes compartilhados (vertical e horizontal)
+   Otimizado para impressão A4 com alto contraste.
+   ============================================================ */
+
+:root {
+  --ink: #141210;        /* tinta (quase preto, levemente quente) */
+  --paper: #F5F1E6;      /* papel creme */
+  --paper-2: #ECE6D6;    /* creme mais escuro p/ blocos */
+  --red: #C8102E;        /* vermelho alemão */
+  --gold: #C8920A;       /* dourado (escurecido p/ contraste de texto) */
+  --gold-bright: #E8A200;/* dourado vivo (só faixas/decoração) */
+  --muted: #4A453B;      /* texto secundário (contraste AA no creme) */
+  --line: #D8D0BD;       /* linhas/divisórias */
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #8a857a; /* fundo na tela; some na impressão */
+  font-family: "Inter", "Source Sans 3", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, .serif {
+  font-family: "Playfair Display", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  font-weight: 800;
+}
+
+/* Folha A4 */
+.sheet {
+  background: var(--paper);
+  position: relative;
+  margin: 14px auto;
+  box-shadow: 0 6px 30px rgba(0,0,0,.35);
+  overflow: hidden;
+}
+.sheet--v { width: 210mm; height: 297mm; }
+.sheet--h { width: 297mm; height: 210mm; }
+
+/* Faixa da bandeira alemã */
+.flag { display: flex; flex-direction: column; }
+.flag span { display: block; flex: 1; }
+.flag .k { background: #141210; }
+.flag .r { background: var(--red); }
+.flag .g { background: var(--gold-bright); }
+.flag--h { flex-direction: row; }
+
+/* Rótulo caixa-alta */
+.kicker {
+  font-weight: 700;
+  font-size: 8.5pt;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+/* Pílulas de fatos rápidos */
+.facts { display: flex; gap: 6px; flex-wrap: wrap; }
+.fact {
+  border: 1.4px solid var(--ink);
+  border-radius: 4px;
+  padding: 4px 7px;
+  line-height: 1.05;
+}
+.fact b {
+  display: block;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 12pt;
+  color: var(--red);
+}
+.fact span {
+  font-size: 7pt;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Ícone/ilustração */
+.ill { color: var(--ink); }
+.ill svg { display: block; width: 100%; height: 100%; }
+
+/* Foto */
+.photo { background: var(--paper-2); overflow: hidden; }
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+/* QR */
+.qr { background: #fff; padding: 6px; border: 1.4px solid var(--ink); border-radius: 6px; }
+.qr img { display: block; width: 100%; height: 100%; }
+
+/* Créditos */
+.credits { font-size: 6.4pt; color: var(--muted); line-height: 1.35; }
+
+/* ======================= IMPRESSÃO ======================= */
+@media print {
+  html, body { background: #fff; }
+  .sheet { margin: 0; box-shadow: none; }
+  .screen-only { display: none !important; }
+}
+
+@media screen {
+  .print-hint {
+    max-width: 210mm;
+    margin: 18px auto 4px;
+    color: #f4f0e6;
+    font-size: 13px;
+    line-height: 1.5;
+  }
+  .print-hint b { color: #fff; }
+  .print-hint code { background: rgba(255,255,255,.15); padding: 1px 6px; border-radius: 4px; }
+}
+
+/* Força cores na impressão (fundos, fotos, faixas) */
+* { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+
+@page { margin: 0; }

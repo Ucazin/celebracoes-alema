@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Árvore de Natal">
+  <!-- star -->
+  <path d="M60 12l3.2 6.8 7.4 1-5.4 5.2 1.3 7.3L60 35.9l-6.5 3.4 1.3-7.3-5.4-5.2 7.4-1L60 12Z" fill="currentColor" fill-opacity="0.15"/>
+  <path d="M60 12l3.2 6.8 7.4 1-5.4 5.2 1.3 7.3L60 35.9l-6.5 3.4 1.3-7.3-5.4-5.2 7.4-1L60 12Z"/>
+  <!-- tree tiers -->
+  <path d="M60 40 40 64h40L60 40Z"/>
+  <path d="M60 56 34 84h52L60 56Z"/>
+  <path d="M60 72 28 104h64L60 72Z"/>
+  <!-- trunk -->
+  <path d="M54 104h12"/>
+  <!-- baubles -->
+  <circle cx="52" cy="78" r="2.4" fill="currentColor" stroke="none" fill-opacity="0.55"/>
+  <circle cx="68" cy="90" r="2.4" fill="currentColor" stroke="none" fill-opacity="0.55"/>
+  <circle cx="60" cy="68" r="2.4" fill="currentColor" stroke="none" fill-opacity="0.55"/>
+</svg>

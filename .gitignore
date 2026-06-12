@@ -1,0 +1,10 @@
+# Dependências (não vão para o GitHub Pages)
+node_modules/
+
+# Artefatos de QA (screenshots de verificação)
+pdf/shots/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celebrações da Cultura Alemã — o que são e como surgiram</title>
+<meta name="description" content="Cinco celebrações que revelam a alma da Alemanha: Oktoberfest, Natal, Karneval, Páscoa e o Dia da Unidade Alemã. O que são e como surgiram, com imagens e animação.">
+<meta name="theme-color" content="#17150F">
+<meta property="og:title" content="Celebrações da Cultura Alemã">
+<meta property="og:description" content="Oktoberfest, Natal, Karneval, Páscoa e a Unidade Alemã — o que são e como surgiram.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/einheit.jpg">
+<link rel="icon" href="assets/svg/weihnachten.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<nav class="dots" id="dots" aria-label="Navegação entre celebrações"></nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="topo">
+  <div class="flagline"><i class="k"></i><i class="r"></i><i class="g"></i></div>
+  <div class="hero__bg" id="heroBg" aria-hidden="true"></div>
+  <div class="wrap hero__inner">
+    <p class="kicker eyebrow" data-anim>Cultura &amp; Tradição · Deutschland</p>
+    <h1 data-anim>Celebrações da<br><em>Cultura</em> <span class="au">Alemã</span></h1>
+    <p class="de" data-anim>Feste &amp; Traditionen Deutschlands</p>
+    <p class="lede" data-anim>Cinco celebrações que revelam a alma da Alemanha — o que são e como surgiram. Role a página e percorra cada uma com imagens e movimento.</p>
+    <div class="counter-row" data-anim>
+      <div class="c"><b data-count="5">5</b><span>Celebrações</span></div>
+      <div class="c"><b data-count="215" data-suffix="+">215+</b><span>Anos de história</span></div>
+      <div class="c"><b data-count="6" data-suffix=" mi">6 mi</b><span>Visitantes na Wiesn</span></div>
+    </div>
+  </div>
+  <div class="scrollcue" aria-hidden="true">
+    <div class="mouse"></div>
+    <span>Role para explorar</span>
+  </div>
+</header>
+
+<!-- ===================== INTRO ===================== -->
+<section class="intro">
+  <div class="wrap">
+    <p class="kicker reveal">Panorama</p>
+    <h2 class="reveal">Da cerveja da Baviera à reunificação do país, a Alemanha celebra a sua história.</h2>
+    <p class="reveal">Cada festa carrega séculos de tradição — ritos antigos, fé, comunidade e memória. Conheça cinco delas: o que representam hoje e a origem de cada uma.</p>
+  </div>
+</section>
+
+<!-- ===================== CELEBRAÇÕES (geradas via JS) ===================== -->
+<main id="sections"></main>
+
+<!-- ===================== RODAPÉ ===================== -->
+<footer class="foot" id="creditos">
+  <div class="wrap">
+    <div class="flagline"><i class="k"></i><i class="r"></i><i class="g"></i></div>
+    <p class="kicker" style="color:var(--gold-bright)">Sobre este projeto</p>
+    <h2>Um convite a conhecer a cultura alemã — no papel e na tela.</h2>
+    <div class="grid">
+      <div class="credits">
+        <p><b>Imagens:</b> fotografias do Wikimedia Commons sob licenças livres —
+        Oktoberfest ©Jan&nbsp;Czeczotka (CC&nbsp;BY-SA&nbsp;4.0) · Mercado de Natal ©Stoschmidt (CC&nbsp;BY-SA&nbsp;3.0) ·
+        Karneval (domínio público) · Páscoa ©Edbruynzeels (CC&nbsp;BY-SA&nbsp;4.0) ·
+        Portão de Brandemburgo ©Pro2 (CC&nbsp;BY-SA&nbsp;3.0). Ilustrações originais do projeto.</p>
+        <p><b>Conteúdo educativo.</b> Acompanha o infográfico impresso “Celebrações da Cultura Alemã”.
+        Animações com <a href="https://gsap.com" rel="noopener">GSAP</a>. Respeita a preferência de movimento reduzido do sistema.</p>
+      </div>
+      <div class="qrbox">
+        <img src="assets/img/qr.svg" alt="QR code deste site">
+        <div>Compartilhe<br>apontando a câmera<br>para o QR code.</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<noscript>
+  <div style="padding:24px;background:#C8102E;color:#fff;text-align:center;font-family:sans-serif">
+    Este site usa animações com JavaScript. Ative o JavaScript para ver as celebrações com movimento.
+  </div>
+</noscript>
+
+<script src="assets/js/data.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

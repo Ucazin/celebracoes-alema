@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infográfico A4 Vertical — Celebrações da Cultura Alemã</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="print.css">
+<style>
+  @page { size: A4 portrait; margin: 0; }
+
+  .sheet--v { display: flex; flex-direction: column; }
+  .pad { padding: 8mm 12mm 7mm 14mm; display: flex; flex-direction: column; height: 100%; }
+
+  /* faixa de bandeira vertical na borda esquerda */
+  .edge { position: absolute; left: 0; top: 0; bottom: 0; width: 6mm; }
+
+  /* Cabeçalho */
+  header.head { display: grid; grid-template-columns: 1fr auto; gap: 8mm; align-items: end;
+    border-bottom: 2.4px solid var(--ink); padding-bottom: 3.5mm; }
+  .head h1 { font-size: 26pt; line-height: .98; margin: 2px 0 3px; letter-spacing: -.01em; }
+  .head h1 em { color: var(--red); font-style: normal; }
+  .head .sub { font-size: 8.7pt; color: var(--muted); max-width: 118mm; line-height: 1.4; margin: 2mm 0 0; }
+  .head .de { font-size: 8.2pt; color: var(--gold); font-weight: 600; letter-spacing: .04em; }
+  .head .badge { text-align: center; }
+  .head .badge .ring { width: 21mm; height: 21mm; border: 2.2px solid var(--ink); border-radius: 50%;
+    display: grid; place-items: center; }
+  .head .badge .ring b { font-family: "Playfair Display", serif; font-size: 14pt; color: var(--red); line-height: 1; }
+  .head .badge small { margin-top: 2px; }
+  .head .badge small { display: block; font-size: 6.5pt; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin-top: 3px; }
+
+  /* Lista de celebrações */
+  .list { flex: 1; display: flex; flex-direction: column; }
+  .row { display: grid; grid-template-columns: 43mm 1fr; gap: 7mm; flex: 1;
+    border-bottom: 1.2px solid var(--line); padding: 2.6mm 0; align-items: stretch; min-height: 0; }
+  .row:last-child { border-bottom: 0; }
+  .row .photo { border-radius: 5px; position: relative; }
+  .row .photo .ill { position: absolute; right: -7mm; bottom: 3mm; width: 14mm; height: 14mm;
+    background: var(--paper); border: 1.4px solid var(--ink); border-radius: 50%; padding: 2.2mm; color: var(--ink); }
+  .row .body { display: flex; flex-direction: column; min-width: 0; }
+  .row .meta { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+  .row .num { font-family: "Playfair Display", serif; font-size: 12pt; color: var(--gold); font-weight: 900; }
+  .row h2 { font-size: 16.5pt; line-height: 1; margin: 1px 0 0; }
+  .row .de2 { font-size: 7.6pt; color: var(--muted); font-weight: 600; }
+  .row .when { font-size: 7.4pt; color: var(--muted); margin: 1.5mm 0 2mm; }
+  .row .when b { color: var(--red); text-transform: uppercase; letter-spacing: .08em; font-size: 6.8pt; }
+  .row p { margin: 0 0 auto; font-size: 8.4pt; line-height: 1.4; color: var(--ink); }
+  .row p .lead { color: var(--red); font-weight: 700; }
+  .row .facts { margin-top: 2.2mm; }
+  .row .fact { padding: 3px 7px; }
+  .row .fact b { font-size: 11pt; }
+
+  /* Rodapé */
+  footer.foot { display: grid; grid-template-columns: auto 1fr auto; gap: 6mm; align-items: center;
+    border-top: 2.4px solid var(--ink); padding-top: 3mm; margin-top: 1mm; }
+  .foot .qr { width: 17mm; height: 17mm; }
+  .foot .cta b { font-family: "Playfair Display", serif; font-size: 10pt; }
+  .foot .cta { font-size: 7.6pt; color: var(--muted); line-height: 1.35; }
+  .foot .cta .big { color: var(--ink); font-size: 8.2pt; }
+</style>
+</head>
+<body>
+
+<p class="print-hint screen-only">
+  <b>Infográfico A4 — Vertical.</b> Para gerar o PDF: <b>Ctrl/Cmd + P</b> → Destino <b>“Salvar como PDF”</b> →
+  Papel <b>A4</b> → Margens <b>Nenhuma</b> → ative <b>“Gráficos de plano de fundo”</b>.
+  Versão horizontal: <code>horizontal.html</code>.
+</p>
+
+<section class="sheet sheet--v">
+  <div class="edge flag"><span class="k"></span><span class="r"></span><span class="g"></span></div>
+  <div class="pad">
+
+    <header class="head">
+      <div>
+        <div class="kicker">Cultura &amp; Tradição · Deutschland</div>
+        <h1>Celebrações da <em>Cultura Alemã</em></h1>
+        <div class="de">Feste &amp; Traditionen Deutschlands</div>
+        <p class="sub">Cinco celebrações que revelam a alma da Alemanha — o que são e como surgiram. Aponte a câmera do celular para o QR e mergulhe em cada uma com imagens e animação.</p>
+      </div>
+      <div class="badge">
+        <div class="ring"><b>5</b></div>
+        <small>Celebrações</small>
+      </div>
+    </header>
+
+    <div class="list">
+
+      <article class="row">
+        <div class="photo"><img src="../assets/img/oktoberfest.jpg" alt="Oktoberfest em Munique ao entardecer">
+          <div class="ill"><img src="../assets/svg/oktoberfest.svg" alt=""></div></div>
+        <div class="body">
+          <div class="meta"><span class="num">01</span><h2>Oktoberfest</h2><span class="de2">München</span></div>
+          <div class="when"><b>Set–Out</b> · Munique, Baviera</div>
+          <p><span class="lead">A maior festa popular do mundo.</span> Sob tendas gigantes serve-se a Maß (1 litro de cerveja), comida bávara e música, com os trajes Dirndl e Lederhose. Surgiu em <b>1810</b>, na festa de casamento do príncipe Ludwig da Baviera com a princesa Therese — daí o nome do campo, a Theresienwiese.</p>
+          <div class="facts">
+            <div class="fact"><b>1810</b><span>1ª edição</span></div>
+            <div class="fact"><b>~6 mi</b><span>visitantes/ano</span></div>
+            <div class="fact"><b>1 L</b><span>a Maß</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="photo"><img src="../assets/img/weihnachten.jpg" alt="Mercado de Natal alemão iluminado à noite">
+          <div class="ill"><img src="../assets/svg/weihnachten.svg" alt=""></div></div>
+        <div class="body">
+          <div class="meta"><span class="num">02</span><h2>Weihnachten</h2><span class="de2">Mercados de Natal</span></div>
+          <div class="when"><b>Dezembro</b> · Nuremberg, Dresden, Colônia</div>
+          <p><span class="lead">O Natal e seus mercados (Weihnachtsmärkte):</span> barracas iluminadas, Glühwein, Lebkuchen e artesanato. Nasceram dos mercados de inverno medievais e ganharam ares natalinos nos séc. XIV–XV. A árvore de Natal e o calendário do Advento são heranças alemãs que correram o mundo.</p>
+          <div class="facts">
+            <div class="fact"><b>1434</b><span>Striezelmarkt</span></div>
+            <div class="fact"><b>Glühwein</b><span>vinho quente</span></div>
+            <div class="fact"><b>Séc. XIX</b><span>a árvore viaja</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="photo"><img src="../assets/img/karneval.jpg" alt="Foliões fantasiados no carnaval alemão">
+          <div class="ill"><img src="../assets/svg/karneval.svg" alt=""></div></div>
+        <div class="body">
+          <div class="meta"><span class="num">03</span><h2>Karneval</h2><span class="de2">Fasching · Fastnacht</span></div>
+          <div class="when"><b>Fev–Mar</b> · Renânia — Colônia, Mainz, Düsseldorf</div>
+          <p><span class="lead">O carnaval da Renânia, a “quinta estação”:</span> fantasias, sátira e o desfile Rosenmontagszug. Mistura ritos de fim de inverno e a festa cristã antes da Quaresma. O formato moderno nasceu em Colônia, em <b>1823</b>. Grita-se “Kölle Alaaf!” e “Helau!”.</p>
+          <div class="facts">
+            <div class="fact"><b>1823</b><span>carnaval moderno</span></div>
+            <div class="fact"><b>Alaaf!</b><span>grito de Colônia</span></div>
+            <div class="fact"><b>5ª</b><span>estação do ano</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="photo"><img src="../assets/img/ostern.jpg" alt="Osterbrunnen — fonte decorada com ovos de Páscoa">
+          <div class="ill"><img src="../assets/svg/ostern.svg" alt=""></div></div>
+        <div class="body">
+          <div class="meta"><span class="num">04</span><h2>Ostern</h2><span class="de2">Páscoa</span></div>
+          <div class="when"><b>Mar–Abr</b> · Toda a Alemanha — Francônia</div>
+          <p><span class="lead">A Páscoa alemã, berço do coelhinho (Osterhase)</span> que esconde ovos — citado já em <b>1682</b>. Na Francônia, fontes são enfeitadas com centenas de ovos pintados: os Osterbrunnen. Ovo e coelho simbolizam fertilidade e renascimento na primavera.</p>
+          <div class="facts">
+            <div class="fact"><b>1682</b><span>1º Osterhase</span></div>
+            <div class="fact"><b>Séc. XX</b><span>Osterbrunnen</span></div>
+            <div class="fact"><b>Ovo</b><span>renascimento</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="row">
+        <div class="photo"><img src="../assets/img/einheit.jpg" alt="Portão de Brandemburgo ao entardecer, em Berlim">
+          <div class="ill"><img src="../assets/svg/einheit.svg" alt=""></div></div>
+        <div class="body">
+          <div class="meta"><span class="num">05</span><h2>Tag der Einheit</h2><span class="de2">Dia da Unidade Alemã</span></div>
+          <div class="when"><b>3 de Outubro</b> · Nacional — Portão de Brandemburgo</div>
+          <p><span class="lead">O feriado nacional que celebra a reunificação.</span> Após a queda do Muro de Berlim (<b>1989</b>), a Alemanha Oriental e a Ocidental se reuniram em 3 de outubro de <b>1990</b>. Marca-se com o Bürgerfest — uma grande festa cívica — junto ao Portão de Brandemburgo.</p>
+          <div class="facts">
+            <div class="fact"><b>1989</b><span>queda do Muro</span></div>
+            <div class="fact"><b>1990</b><span>reunificação</span></div>
+            <div class="fact"><b>41</b><span>anos divididos</span></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <footer class="foot">
+      <div class="qr"><img src="../assets/img/qr.svg" alt="QR code para o site"></div>
+      <div class="cta">
+        <b>Explore com movimento.</b><br>
+        <span class="big">Aponte a câmera do celular para o QR</span> e conheça a história de cada celebração com imagens e animação.
+      </div>
+      <div class="credits" style="text-align:right; max-width:64mm">
+        Fotos: Wikimedia Commons (licenças livres) — Oktoberfest ©Jan Czeczotka · Natal ©Stoschmidt · Karneval (dom. público) · Páscoa ©Edbruynzeels · Portão de Brandemburgo ©Pro2. Ilustrações originais. Projeto educativo.
+      </div>
+    </footer>
+
+  </div>
+</section>
+
+</body>
+</html>

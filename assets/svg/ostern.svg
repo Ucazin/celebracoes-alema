@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Ovo de Páscoa decorado">
+  <!-- egg -->
+  <path d="M60 16c16 0 30 26 30 46a30 30 0 0 1-60 0c0-20 14-46 30-46Z" fill="currentColor" fill-opacity="0.12"/>
+  <path d="M60 16c16 0 30 26 30 46a30 30 0 0 1-60 0c0-20 14-46 30-46Z"/>
+  <!-- decorative bands -->
+  <path d="M33 52c8 5 17 7 27 7s19-2 27-7" stroke-opacity="0.75"/>
+  <path d="M31 74c9 5 19 7 29 7s20-2 29-7" stroke-opacity="0.75"/>
+  <!-- zigzag -->
+  <path d="M40 63l5-4 5 4 5-4 5 4 5-4 5 4 5-4 5 4" stroke-opacity="0.9"/>
+  <!-- dots -->
+  <circle cx="48" cy="42" r="2.2" fill="currentColor" stroke="none"/>
+  <circle cx="60" cy="38" r="2.2" fill="currentColor" stroke="none"/>
+  <circle cx="72" cy="42" r="2.2" fill="currentColor" stroke="none"/>
+</svg>

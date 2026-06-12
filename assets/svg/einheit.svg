@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Portão de Brandemburgo">
+  <!-- quadriga (simplified) -->
+  <path d="M52 22h16M60 22v-6" stroke-opacity="0.8"/>
+  <circle cx="60" cy="14" r="2.6" fill="currentColor" stroke="none"/>
+  <!-- entablature -->
+  <rect x="30" y="30" width="60" height="10" fill="currentColor" fill-opacity="0.12"/>
+  <rect x="30" y="30" width="60" height="10"/>
+  <!-- pediment line -->
+  <path d="M34 40v50M86 40v50" stroke-opacity="0.4"/>
+  <!-- columns -->
+  <path d="M38 42v46M50 42v46M70 42v46M82 42v46"/>
+  <!-- base -->
+  <rect x="26" y="88" width="68" height="8" fill="currentColor" fill-opacity="0.12"/>
+  <rect x="26" y="88" width="68" height="8"/>
+  <path d="M22 100h76" stroke-width="3.6"/>
+</svg>
